@@ -12,6 +12,8 @@ PAGES = [
    "Terms of Use for the Slopcore Globe app, including the Personal Playlists subscription."),
   ("credits.html", "credits/index.html", "/credits/", "Credits – Slopcore Globe",
    "Credits for Slopcore Globe: Model 01 from slopcore.fun, posts from X and their creators, fonts and open-source licences."),
+  ("playlist.html", "p/index.html", "/p/", "Add this playlist – Slopcore Globe",
+   "Open a shared Slopcore Globe playlist in the app."),
   ("404.html", "404.html", None, "Page not found – Slopcore Globe", "Page not found."),
 ]
 def nav(path):
@@ -19,7 +21,7 @@ def nav(path):
     return "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == path else ""}>{t}</a>' for h, t in items)
 def page(src, path, title, desc):
     body = (ROOT / "src" / src).read_text()
-    cls = "wrap" if src in ("home.html", "404.html") else "wrap prose"
+    cls = "wrap" if src in ("home.html", "404.html", "playlist.html") else "wrap prose"
     canon = f'<link rel="canonical" href="https://slopcoreglobe.com{path}">\n' if path else ""
     return f"""<!DOCTYPE html>
 <html lang="en">

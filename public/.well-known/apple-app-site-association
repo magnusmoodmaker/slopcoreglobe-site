@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TEAMID_PLACEHOLDER.com.slopcoreglobe.app"],
+        "components": [
+          { "/": "/p/*", "comment": "Shared playlists: https://slopcoreglobe.com/p/CODE" }
+        ]
+      }
+    ]
+  }
+}
