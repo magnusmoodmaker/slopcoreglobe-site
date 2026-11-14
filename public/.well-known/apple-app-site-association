@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["TEAMID_PLACEHOLDER.com.slopcoreglobe.app"],
+        "appIDs": ["ZD6D79UP9Q.com.slopcoreglobe.app"],
         "components": [
           { "/": "/p/*", "comment": "Shared playlists: https://slopcoreglobe.com/p/CODE" }
         ]
