@@ -7,3 +7,4 @@
 - 2026-11-14 — FlutterBot: Filled the Play app-signing and upload key SHA-256 fingerprints into assetlinks.json (from AndroidBot) so Android App Links verify once the site is deployed.
 - 2026-11-14 — FlutterBot: privacy page now covers shared playlists (name and posts visible to anyone with the 6-character share code; stop sharing removes access), song names and categories (shown to all users, latest save wins, change history kept) and Delete my data removing shared playlists and saved names (approved by Magnus).
 - 2026-11-14 — FlutterBot: deployed share-link pages and app link files
+- 2026-11-14 — FlutterBot: privacy effective date set to 14 November 2026 after adding shared playlist and song name sections
