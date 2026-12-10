@@ -1,5 +1,5 @@
 <h1>Slopcore Globe Privacy Policy</h1>
-<p class="meta"><strong>Effective date: 14 November 2026</strong></p>
+<p class="meta"><strong>Effective date: 10 December 2026</strong></p>
 <p class="lead">The short version: Slopcore Globe needs <strong>no login</strong>, has <strong>no ads, no advertising or analytics SDKs and no tracking</strong>, and we <strong>never sell your data</strong>. The app uses a random install ID, sent only when you save, suggest, report, tag, make a playlist, send feedback or delete your data, never with the routine refresh of the globe. Posts and videos come from X, so X can see your device when they load. Payments are handled entirely by Apple or Google. The details are below.</p>
 
 <h2>Who we are</h2>
@@ -15,12 +15,12 @@
 <li>It does not ask for your name, email address or phone number, and you don't need an account to browse, watch or listen.</li>
 <li>It does not use your location, contacts, photos or camera.</li>
 <li>It contains no advertising, no advertising ID, no third-party analytics and no crash-reporting SDK of its own.</li>
-<li>It does not sign you in to X, and never posts, likes, follows or sends messages on X for you. A separate sign-in with X is used only by the app owner for administration (see <a href="#admin">Sign in with X (owner only)</a>). It is not offered to other users and collects no user data.</li>
+<li>It does not sign you in to X, and never posts, likes, follows or sends messages on X for you. There is no login of any kind in the app.</li>
 <li>We do not sell, rent or share your data for advertising, and we do not use it to profile you or to train AI models.</li>
 </ul>
 
 <h2 id="install-id">Your random install ID</h2>
-<p>The first time you open the app it creates a random ID (a UUID) and stores it on your phone. It is not linked to your name, phone number, Apple ID, Google account or advertising ID. <strong>The app does not send it when it refreshes the globe</strong> (about once a minute) or when you just look at posts. It is sent to our server only when you do one of these: save a post, make, change or share a playlist, save a song name, add a private tag, suggest a post, report a post, send feedback, or use Delete my data. That lets the server tell which saves, playlists, tags, suggestions and reports come from the same install. Deleting the app deletes the ID from your phone; a reinstall gets a new one.</p>
+<p>The first time you open the app it creates a random ID (a UUID) and stores it on your phone. It is not linked to your name, phone number, Apple ID, Google account or advertising ID. The app does not send your install ID when it loads new posts or while you browse, watch or listen to them. The one exception is a yes/no check once each time the app starts: it asks the server whether this phone is the developer's phone. Our server answers yes or no and does not store the ID for that check. Apart from that, it is sent to our server only when you do one of these: save a post, make, change or share a playlist, add a private tag, suggest a post, report a post, send feedback, or use Delete my data. That lets the server tell which saves, playlists, tags, suggestions and reports come from the same install. Deleting the app deletes the ID from your phone; a reinstall gets a new one. Double-tapping the version line in Settings copies your install ID to the clipboard, so you can quote it in a support or deletion request.</p>
 
 <h2>Data our server stores</h2>
 <p>Our server is a database run for us by <strong>Supabase</strong> (see <a href="#processors">Service providers</a>). It stores:</p>
@@ -30,27 +30,27 @@
 <tr><td><strong>Anonymous save counts:</strong> how many installs saved each post, as a total, without any install ID.</td><td>For the "liked" sort, the leaderboard and so we can see which posts are popular. The count cannot be traced back to you.</td><td>Kept as a running total per post.</td></tr>
 <tr><td><strong>Your private tags:</strong> the install ID, the post ID and the tag you typed (up to 24 characters).</td><td>To keep your tags and, when many people use the same tag, to let us decide whether to make it a shared tag for everyone. Your tags are private to you until we promote the tag; a shared tag carries no install ID.</td><td>Until you remove the tag or use Delete my data in Settings.</td></tr>
 <tr><td><strong>Feedback:</strong> the text you send, the install ID and the time.</td><td>To read and answer your feedback.</td><td>Up to 12 months, then deleted. You can delete it sooner with Delete my data in Settings.</td></tr>
-<tr><td><strong>Post suggestions:</strong> the link to the X post, the creator's @handle, the install ID, the time, and our review decision.</td><td>So we can review every suggested post before it appears in the app, and limit abuse.</td><td>Up to 12 months, then deleted. You can delete them sooner with Delete my data in Settings.</td></tr>
+<tr><td><strong>Post suggestions:</strong> the link to the X post, the creator's @handle, an optional title, subtitle and categories, the install ID, the time, and our review decision.</td><td>So we can review every suggested post before it appears in the app, and limit abuse.</td><td>Up to 12 months, then deleted. You can delete them sooner with Delete my data in Settings.</td></tr>
 <tr><td><strong>Reports:</strong> the post ID, the reason you chose, the optional note you write (up to 280 characters), the install ID and the time.</td><td>So we can review reported posts and remove them (moderation), and limit abuse.</td><td>Up to 12 months, then deleted. You can delete them sooner with Delete my data in Settings.</td></tr>
 <tr><td><strong>Rate-limit logs:</strong> the install ID and the time of each save or suggestion.</td><td>To stop spam and automated abuse.</td><td>Deleted automatically after 2 days.</td></tr>
 </table>
 <h3 id="shared-playlists">Shared playlists</h3>
 <p>When you share a star playlist, its name (free text, emojis allowed, up to 96 characters) and the list of posts in it are stored on our server and <strong>can be seen by anyone who has your 6-character share code</strong>. You can stop sharing at any time, which removes access for everyone using that code.</p>
-<h3 id="song-names">Song names and categories</h3>
-<p>Names and up to 3 categories you save for a song are stored on our server and <strong>shown to all Slopcore Globe users</strong>. The latest save replaces earlier ones, and we keep a change history so edits can be undone.</p>
-<p>Please don't write personal information in the report note, in tags, playlist names, song names or feedback.</p>
+<h3 id="song-names">Song titles, subtitles and categories</h3>
+<p>The title, subtitle and categories shown on a song are set by the developer and are shown to all Slopcore Globe users. When you suggest a post you can optionally propose a title, subtitle and categories; they are stored with your suggestion and only go live if the developer approves the post. Please don't write personal information in these fields.</p>
+<p>Please don't write personal information in the report note, in tags, playlist names or feedback.</p>
 <p>Like any internet service, our server provider sees your device's <strong>IP address</strong> when the app connects and may keep short-lived technical logs for operation and security. We don't use IP addresses to identify you.</p>
 
 <h2>Data that stays on your phone</h2>
-<p>These are saved only on your device and are never sent to us: the order of your playlists, creators you blocked and posts you hid in Slopcore Globe, your settings (layout, card effects, visualizer, volume, clock), the post you were last playing, and a cached copy of your subscription status. Deleting the app deletes them.</p>
+<p>These are saved only on your device and are never sent to us: the order of your playlists, creators you blocked and posts you hid in Slopcore Globe, your settings (layout, Audio Visualiser, volume, clock), the post you were last playing, and a cached copy of your subscription status. Deleting the app deletes them.</p>
 <ul>
 <li><strong>Blocking</strong> a creator only hides their posts in Slopcore Globe on your phone. It does not block them on X and nothing is sent to us or to X.</li>
-<li><strong>Motion sensor:</strong> if Card effects are on, the app reads the phone's tilt to animate the cards. The readings are used on the phone in real time and never stored or sent. You can turn this off in Settings › Card effects.</li>
+<li><strong>Motion sensor:</strong> the app reads the phone's tilt to animate the cards. The readings are used on the phone in real time and never stored or sent.</li>
 <li><strong>Now Playing and media buttons:</strong> in the landscape player the app shows the post's text, @handle and picture in your phone's Now Playing controls (lock screen, car, headphones). This stays on your device and the devices you connect it to.</li>
 <li><strong>Screen mirroring:</strong> the app checks whether your screen is mirrored so the optional "keep video in app while mirroring" setting can work. Nothing is stored or sent.</li>
 </ul>
 
-<h2 id="visualizer">The sound visualizer</h2>
+<h2 id="visualizer">The Audio Visualiser</h2>
 <p>On both iPhone and Android the visualizer follows the sound of <strong>the app's own audio</strong> (the video that is playing), analysed on the phone in real time. <strong>The app does not use the microphone on either platform and never asks for microphone permission.</strong> The levels are never recorded, saved or sent anywhere.</p>
 
 <h2 id="x">Posts and videos from X</h2>
@@ -63,8 +63,8 @@
 <h2 id="subscription">Personal Playlists subscription</h2>
 <p>The optional subscription is bought through the <strong>Apple App Store</strong> or <strong>Google Play</strong>. Apple or Google handles the payment and your payment details; we never see your card or billing details. The app asks the store on your phone whether your subscription is active, and keeps that answer on the phone for up to 7 days so it keeps working offline. We do not send your purchase details to our server. Apple's and Google's own privacy policies apply to the purchase.</p>
 
-<h2 id="admin">Sign in with X (owner only)</h2>
-<p>The app does <strong>not</strong> sign users in to X and does not ask you to log in to anything. The only exception is a hidden admin screen that only the owner of Slopcore Globe uses to review suggested posts, feedback and tags. It signs in with the owner's own X account (OAuth 2.0). Our server checks the X account ID, and only the owner's account unlocks it. If anyone else tries, nothing is unlocked and the X access token is not stored.</p>
+<h2 id="admin">Developer tools</h2>
+<p>A few tools are for the developer only: measuring a song's tempo (BPM), editing song titles, subtitles and categories, adding or renaming shared categories, publishing a suggested post at once, and an Admin screen to review suggestions, feedback, categories and save counts. They work only on the developer's own phone, which our server recognises by its install ID, and the server checks this again for every request. For these requests the server keeps a short log (up to two days) of the developer phone's admin calls, to limit how often they can be made; for refused requests it stores only the time. On other phones they do not appear. On the developer's phone the tempo measurement analyses the sound of the app's own video (never the microphone) and sends the install ID and the tempo to our server. No personal data of other users is shown in the Admin screen beyond what is in the feedback text, suggested links and @handles described above.</p>
 
 <h2 id="account">Optional Sign in with Apple (iPhone)</h2>
 <p>A future version of the iPhone app may offer an optional Sign in with Apple, only to sync your playlist across your devices. If you use it, Apple shares a stable user ID with us and, depending on your choice, your email address or an Apple private relay address. Supabase stores this account and links it to the install IDs of the phones you sign in on. We use it only to sync your playlist. You can delete the account at any time in the app (Settings › Delete account), which removes the account and its links; or email us. You can also stop using Sign in with Apple in your Apple ID settings.</p>
@@ -73,7 +73,7 @@
 <ul>
 <li><strong>Providing the app and features you ask for</strong> (your playlist, the subscription, an optional account): performance of a contract, GDPR Article 6(1)(b).</li>
 <li><strong>Reviewing suggestions and reports, moderation, rate limits and security</strong>: our legitimate interest in running a safe service, Article 6(1)(f).</li>
-<li><strong>Motion sensor effects</strong>: you turn them on, and you can turn them off at any time; the data never leaves your phone.</li>
+<li><strong>Motion sensor effects</strong>: our legitimate interest in showing the animated card effects (GDPR Article 6(1)(f)); the data never leaves your phone.</li>
 </ul>
 
 <h2 id="processors">Service providers and where data is stored</h2>
@@ -103,6 +103,7 @@
 
 <h2>Changes to this policy</h2>
 <p>If we change how the app handles data, we will update this page and the effective date at the top. For important changes, we will also tell you in the app.</p>
+<p>10 December 2026: we described the tools that only the developer uses (there is no login in the app), explained when the install ID is sent, updated the song titles, subtitles and categories section, and updated the text about settings and the motion sensor.</p>
 
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:hello@slopcoreglobe.com">hello@slopcoreglobe.com</a></p>
