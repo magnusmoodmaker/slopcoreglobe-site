@@ -10,3 +10,4 @@
 - 2026-11-14 — FlutterBot: privacy effective date set to 14 November 2026 after adding shared playlist and song name sections
 - 2026-11-14 — FlutterBot: filled Apple Team ID into apple-app-site-association so iOS share links can open the app
 - 2026-12-10 — FlutterBot: privacy page updated for build 1.0.0+63 (approved by Magnus): no login and a new Developer tools section replace the owner-only Sign in with X text, install ID wording and double-tap copy sentence, song titles/subtitles/categories set by the developer with no 3-category limit, settings cleanup (Audio Visualiser, motion sensor always on), effective date 10 December 2026.
+- 2026-12-10 — FlutterBot: privacy page top summary now says the install ID is sent "never just from browsing, watching or listening" instead of "never with the routine refresh of the globe" (approved by Magnus).
