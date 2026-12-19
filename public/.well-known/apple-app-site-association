@@ -4,7 +4,7 @@
       {
         "appIDs": ["ZD6D79UP9Q.com.slopcoreglobe.app"],
         "components": [
-          { "/": "/p/*", "comment": "Shared playlists: https://slopcoreglobe.com/p/CODE" }
+          { "/": "/p/*", "comment": "Shared playlists: https://slopcoreglobe.com/p/?c=CODE and legacy /p/CODE" }
         ]
       }
     ]
