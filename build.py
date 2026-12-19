@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 PAGES = [
   # src, out, path, title, description
-  ("home.html", "index.html", "/", "Slopcore Globe – AI music videos from X on a globe",
+  ("home.html", "index.html", "/", "Slopcore Globe – AI music videos from X",
    "Slopcore Globe is a music player that plays AI music videos from X. Coming soon to iOS and Android."),
   ("privacy.html", "privacy/index.html", "/privacy/", "Privacy Policy – Slopcore Globe",
    "How the Slopcore Globe app handles your information: no login, no ads, no tracking, a random install ID for your playlist."),
@@ -42,7 +42,7 @@ def page(src, path, title, desc):
 <main class="{cls}">
 {body.strip()}
 </main>
-<footer class="site-footer"><div class="wrap"><span>© 2026 Magnus Kyltveit · <a href="mailto:hello@slopcoreglobe.com">hello@slopcoreglobe.com</a></span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/credits/">Credits</a> · <a rel="noopener" href="https://x.com/slopcoreglobe">@slopcoreglobe</a></span></div></footer>
+<footer class="site-footer"><div class="wrap"><span>© 2026 Magnus Kyltveit (Kyltveit ENK, org. no. 938613125) · <a href="mailto:hello@slopcoreglobe.com">hello@slopcoreglobe.com</a></span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/credits/">Credits</a> · <a rel="noopener" href="https://x.com/slopcoreglobe">@slopcoreglobe</a></span></div></footer>
 </body>
 </html>
 """

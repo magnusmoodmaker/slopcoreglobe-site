@@ -17,7 +17,7 @@
 <header class="site-header"><div class="wrap"><a class="brand" href="/" aria-label="Slopcore Globe home"><img src="/apple-touch-icon.png" alt="" width="34" height="34"><span>Slopcore Globe</span></a><nav class="site-nav" aria-label="Main"><a href="/">Home</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/terms/">Terms</a></nav></div></header>
 <main class="wrap prose">
 <h1>Slopcore Globe Privacy Policy</h1>
-<p class="meta"><strong>Effective date: 10 December 2026</strong></p>
+<p class="meta"><strong>Effective date: 19 December 2026</strong></p>
 <p class="lead">The short version: Slopcore Globe needs <strong>no login</strong>, has <strong>no ads, no advertising or analytics SDKs and no tracking</strong>, and we <strong>never sell your data</strong>. The app uses a random install ID, sent only when you save, suggest, report, tag, make a playlist, send feedback or delete your data, never just from browsing, watching or listening. Posts and videos come from X, so X can see your device when they load. Payments are handled entirely by Apple or Google. The details are below.</p>
 
 <h2>Who we are</h2>
@@ -33,7 +33,7 @@
 <li>It does not ask for your name, email address or phone number, and you don't need an account to browse, watch or listen.</li>
 <li>It does not use your location, contacts, photos or camera.</li>
 <li>It contains no advertising, no advertising ID, no third-party analytics and no crash-reporting SDK of its own.</li>
-<li>It does not sign you in to X, and never posts, likes, follows or sends messages on X for you. There is no login of any kind in the app.</li>
+<li>It does not sign you in to X, and never posts, likes, follows or sends messages on X for you. There is no login in the current app (an optional Sign in with Apple is planned, see below).</li>
 <li>We do not sell, rent or share your data for advertising, and we do not use it to profile you or to train AI models.</li>
 </ul>
 
@@ -46,6 +46,7 @@
 <tr><th>What</th><th>Why</th><th>How long</th></tr>
 <tr><td><strong>Your saves and playlists:</strong> the install ID, the ID of each post you saved or put in a playlist, the playlist's name, and when.</td><td>To keep your Personal Playlists and restore them if you reinstall.</td><td>Until you remove the post or playlist (that deletes the row) or use Delete my data in Settings.</td></tr>
 <tr><td><strong>Anonymous save counts:</strong> how many installs saved each post, as a total, without any install ID.</td><td>For the "liked" sort, the leaderboard and so we can see which posts are popular. The count cannot be traced back to you.</td><td>Kept as a running total per post.</td></tr>
+<tr><td><strong>My Instant Adds (Yearly):</strong> the install ID, the link and ID of each starred X post you add, and, if the post is not yet in the Library, a private card with its public details (text, creator, @handle, media links) read once from X.</td><td>So your starred X posts play right away in your instant library on your phone and on reinstall. Added posts also go to our review queue and only appear in the Library for everyone if we approve them.</td><td>Stored on your phone and on our server (Supabase) until you remove the post or use Delete my data in Settings.</td></tr>
 <tr><td><strong>Your private tags:</strong> the install ID, the post ID and the tag you typed (up to 24 characters).</td><td>To keep your tags and, when many people use the same tag, to let us decide whether to make it a shared tag for everyone. Your tags are private to you until we promote the tag; a shared tag carries no install ID.</td><td>Until you remove the tag or use Delete my data in Settings.</td></tr>
 <tr><td><strong>Feedback:</strong> the text you send, the install ID and the time.</td><td>To read and answer your feedback.</td><td>Up to 12 months, then deleted. You can delete it sooner with Delete my data in Settings.</td></tr>
 <tr><td><strong>Post suggestions:</strong> the link to the X post, the creator's @handle, an optional title, subtitle and categories, the install ID, the time, and our review decision.</td><td>So we can review every suggested post before it appears in the app, and limit abuse.</td><td>Up to 12 months, then deleted. You can delete them sooner with Delete my data in Settings.</td></tr>
@@ -85,7 +86,14 @@
 <p>A few tools are for the developer only: measuring a song's tempo (BPM), editing song titles, subtitles and categories, adding or renaming shared categories, publishing a suggested post at once, and an Admin screen to review suggestions, feedback, categories and save counts. They work only on the developer's own phone, which our server recognises by its install ID, and the server checks this again for every request. For these requests the server keeps a short log (up to two days) of the developer phone's admin calls, to limit how often they can be made; for refused requests it stores only the time. On other phones they do not appear. On the developer's phone the tempo measurement analyses the sound of the app's own video (never the microphone) and sends the install ID and the tempo to our server. No personal data of other users is shown in the Admin screen beyond what is in the feedback text, suggested links and @handles described above.</p>
 
 <h2 id="account">Optional Sign in with Apple (iPhone)</h2>
-<p>A future version of the iPhone app may offer an optional Sign in with Apple, only to sync your playlist across your devices. If you use it, Apple shares a stable user ID with us and, depending on your choice, your email address or an Apple private relay address. Supabase stores this account and links it to the install IDs of the phones you sign in on. We use it only to sync your playlist. You can delete the account at any time in the app (Settings › Delete account), which removes the account and its links; or email us. You can also stop using Sign in with Apple in your Apple ID settings.</p>
+<p><strong>Not live yet.</strong> The current app has no sign-in. A future version of the iPhone app may offer an optional Sign in with Apple, only to sync your playlist across your devices. If you use it, Apple shares a stable user ID with us and, depending on your choice, your email address or an Apple private relay address. Supabase stores this account and links it to the install IDs of the phones you sign in on. We use it only to sync your playlist. You can delete the account at any time in the app (Settings › Delete account), which removes the account and its links; or email us. You can also stop using Sign in with Apple in your Apple ID settings.</p>
+
+<h2 id="delete">How to delete your data</h2>
+<ul>
+<li><strong>In the app:</strong> tap <strong>Settings › Delete my data</strong>. It deletes everything on our server tied to your install ID (saves, playlists, My Instant Adds, tags, suggestions, reports and feedback) and clears it from your phone, right away.</li>
+<li><strong>By email:</strong> write to <a href="mailto:hello@slopcoreglobe.com?subject=Delete%20my%20data">hello@slopcoreglobe.com</a> (include your install ID, copied by double-tapping the version line in Settings). We reply within 30 days.</li>
+<li>Then uninstall the app to remove what is stored only on your phone.</li>
+</ul>
 
 <h2>Why we can use your data (legal bases)</h2>
 <ul>
@@ -106,7 +114,7 @@
 <p>You have the right to access your data, have it corrected or deleted, restrict or object to how we use it, and receive a copy of it (data portability). You can also complain to the Norwegian Data Protection Authority, <a rel="noopener" href="https://www.datatilsynet.no/">Datatilsynet</a>, or the authority where you live.</p>
 <h3 id="delete">Deleting your data</h3>
 <ul>
-<li><strong>Delete my data:</strong> tap <strong>Settings › Delete my data</strong> in the app. This deletes everything on our server that is tied to your install ID: your saved posts, playlists, shared playlists, saved song names, private tags, post suggestions, reports and feedback. It also clears the same things, and the install ID, from your phone. It happens right away, and you don't need to contact us.</li>
+<li><strong>Delete my data:</strong> tap <strong>Settings › Delete my data</strong> in the app. This deletes everything on our server that is tied to your install ID: your saved posts, playlists, shared playlists, saved song names, My Instant Adds, private tags, post suggestions, reports and feedback. It also clears the same things, and the install ID, from your phone. It happens right away, and you don't need to contact us.</li>
 <li>To remove a single post from a playlist, untick it under Saved in on the post.</li>
 <li>Uninstalling the app removes everything stored on your phone, including the install ID, your settings and your playlists. (Do this after Delete my data if you also want your server data gone, because the app needs the install ID to find it.)</li>
 <li>Rate-limit logs are deleted automatically after 2 days.</li>
@@ -126,6 +134,6 @@
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:hello@slopcoreglobe.com">hello@slopcoreglobe.com</a></p>
 </main>
-<footer class="site-footer"><div class="wrap"><span>© 2026 Magnus Kyltveit · <a href="mailto:hello@slopcoreglobe.com">hello@slopcoreglobe.com</a></span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/credits/">Credits</a> · <a rel="noopener" href="https://x.com/slopcoreglobe">@slopcoreglobe</a></span></div></footer>
+<footer class="site-footer"><div class="wrap"><span>© 2026 Magnus Kyltveit (Kyltveit ENK, org. no. 938613125) · <a href="mailto:hello@slopcoreglobe.com">hello@slopcoreglobe.com</a></span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/credits/">Credits</a> · <a rel="noopener" href="https://x.com/slopcoreglobe">@slopcoreglobe</a></span></div></footer>
 </body>
 </html>
