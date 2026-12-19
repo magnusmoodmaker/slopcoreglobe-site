@@ -12,8 +12,8 @@ PAGES = [
    "Terms of Use for the Slopcore Globe app, including the Starred Posts Playlists subscription."),
   ("credits.html", "credits/index.html", "/credits/", "Credits – Slopcore Globe",
    "Credits for Slopcore Globe: Model 01 from slopcore.fun, posts from X and their creators, fonts and open-source licences."),
-  ("playlist.html", "p/index.html", "/p/", "Add this playlist – Slopcore Globe",
-   "Open a shared Slopcore Globe playlist in the app."),
+  ("playlist.html", "p/index.html", "/p/", "Starred Posts Playlist – Slopcore Globe",
+   "Open this shared Starred Posts Playlist in the Slopcore Globe app."),
   ("404.html", "404.html", None, "Page not found – Slopcore Globe", "Page not found."),
 ]
 def nav(path):
@@ -32,6 +32,19 @@ def page(src, path, title, desc):
 <meta name="description" content="{desc}">
 {canon}<meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Slopcore Globe">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="https://slopcoreglobe.com{path or '/'}">
+<meta property="og:image" content="https://slopcoreglobe.com/og-share-20261219.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Slopcore Globe: a 3D globe with orbiting golden glass cards above the words SLOPCORE Globe on black">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="https://slopcoreglobe.com/og-share-20261219.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
