@@ -9,7 +9,7 @@ PAGES = [
   ("privacy.html", "privacy/index.html", "/privacy/", "Privacy Policy – Slopcore Globe",
    "How the Slopcore Globe app handles your information: no login, no ads, no tracking, a random install ID for your playlist."),
   ("terms.html", "terms/index.html", "/terms/", "Terms of Use – Slopcore Globe",
-   "Terms of Use for the Slopcore Globe app, including the Personal Playlists subscription."),
+   "Terms of Use for the Slopcore Globe app, including the Starred Posts Playlists subscription."),
   ("credits.html", "credits/index.html", "/credits/", "Credits – Slopcore Globe",
    "Credits for Slopcore Globe: Model 01 from slopcore.fun, posts from X and their creators, fonts and open-source licences."),
   ("playlist.html", "p/index.html", "/p/", "Add this playlist – Slopcore Globe",
