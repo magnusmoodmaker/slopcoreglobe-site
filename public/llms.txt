@@ -1,0 +1,14 @@
+# Slopcore Globe
+
+> A living library of AI music videos and slopcore tracks from X, picked and kept growing by the community.
+
+Slopcore Globe is an independent community-curated app and is not affiliated with X. Every track plays from and links straight back to the creator's original post on X.
+
+## Pages
+
+- [Home](https://slopcoreglobe.com/): Slopcore Globe
+- [Q&A](https://slopcoreglobe.com/qa/): Questions and answers about Slopcore Globe and slopcore
+- [What is slopcore?](https://slopcoreglobe.com/qa/what-is-slopcore/): A clear, balanced explainer of what slopcore is
+- [Credits](https://slopcoreglobe.com/credits/): Credits for the app
+- [Privacy](https://slopcoreglobe.com/privacy/): Privacy Policy
+- [Terms](https://slopcoreglobe.com/terms/): Terms of Use

@@ -16,3 +16,4 @@
 - 2026-12-19 — FlutterBot: Renamed Personal Playlists to Starred Posts Playlists and updated My Instant Adds copy across Home, Terms, and Privacy.
 - 2026-12-19 — FlutterBot: added the 3D Slopcore Globe 1200x630 Open Graph and X card preview image for the homepage and shared playlist links.
 - 2026-12-20 — FlutterBot: /p/ playlist page copy now explains the new slopcoreglobe.com/p/?c=CODE share links (legacy /p/CODE noted); AASA /p/* already covers them.
+- 2026-12-27 — FlutterBot: published the 8 agreed Q&As at /qa/, a dedicated /qa/what-is-slopcore/ explainer, FAQPage and Article structured data, sitemap entries, llms.txt, and Q&A links in the site navigation, footer and home page, so visitors, Google and AI search can find the agreed answers.
