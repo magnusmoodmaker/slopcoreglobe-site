@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.slopcoreglobe.app",
+      "sha256_cert_fingerprints": [
+        "40:54:32:05:2F:5A:11:3F:6C:23:39:65:DC:6D:87:6D:93:E2:5F:1F:FF:6A:CF:5E:E8:DC:65:2B:64:6E:8E:C3",
+        "7F:E6:3E:5A:6D:A1:2E:12:C7:2A:92:00:E8:67:57:13:AA:8C:6C:1E:A1:4C:50:95:B6:E2:EC:04:22:2F:81:E3"
+      ]
+    }
+  }
+]

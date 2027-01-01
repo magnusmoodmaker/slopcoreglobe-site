@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["ZD6D79UP9Q.com.slopcoreglobe.app"],
+        "components": [
+          { "/": "/p/*", "comment": "Shared playlists: https://slopcoreglobe.com/p/?c=CODE and legacy /p/CODE" },
+          { "/": "/s/*", "comment": "Shared songs: https://slopcoreglobe.com/s/<status id>" }
+        ]
+      }
+    ]
+  }
+}
